@@ -1,11 +1,11 @@
 {
-  "versionName": "11.19.0",
+  "versionName": "12.14.0",
   "url": "https://wang-bak.pages.dev/GGB.sh",
   "fileName": "GGB.sh",
   "saveDir": "/data/user/0/com.ggb0389.game/files/shell",
   "sizeBytes": 22858957,
   "updateLog": [
-    "11.19优化已知问题，更新闪框解密"
+    "12.14优化若干问题，提升稳定性"
 
 
   ]
