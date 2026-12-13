@@ -1,14 +1,14 @@
 {
-  "versionCode": "6100",
-  "versionName": "6.1.0",
+  "versionCode": "6600",
+  "versionName": "6.6.0",
   "websiteUrl": "https://ace游戏管家.top/",
-  "downloadUrl": "https://wang-bak.pages.dev/ACE.APK",
+  "downloadUrl": "https://wang-bak.pages.dev/apk",
   "sizeBytes": 15149285,
   "fileName": "ACE.apk",
   "forceUpdate": true,
   "updateLog": [
-    "6.1新增检测反作弊，优化性能，提升稳定性",
-    "新增备用模块方案，解决模块被杀问题"
+    "6.6新增云端备份功能，优化性能，提升稳定性",
+    ""
   ]
 }
 
