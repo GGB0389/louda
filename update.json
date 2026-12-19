@@ -1,11 +1,15 @@
 {
-  "versionName": "12.14.0",
+  "versionName": "12.20.0",
   "url": "https://wang-bak.pages.dev/GGB.sh",
   "fileName": "GGB.sh",
   "saveDir": "/data/user/0/com.ggb0389.game/files/shell",
   "sizeBytes": 22858957,
   "updateLog": [
-    "12.14优化若干问题，提升稳定性"
+    "1. Vulkan 失败自动降级 OpenGL ES3",
+    "2. OpenGL 兜底后端加固",
+    "3. Touch::Close() 先停线程再关 fd",
+    "4. 配置写盘线程完成标志修复",
+    "5. 添加运行失败输出日志方便排查问题"
 
 
   ]
